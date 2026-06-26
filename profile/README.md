@@ -16,9 +16,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)"  srcset="assets/slopbucket-horizontal.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/slopbucket-horizontal-light.svg">
-  <img alt="TheSlopBucket" src="assets/slopbucket-horizontal-light.svg" width="540">
+  <source media="(prefers-color-scheme: dark)"  srcset="https://raw.githubusercontent.com/TheSlopBucket/.github/main/profile/assets/slopbucket-horizontal.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/TheSlopBucket/.github/main/profile/assets/slopbucket-horizontal-light.svg">
+  <img alt="TheSlopBucket" src="https://raw.githubusercontent.com/TheSlopBucket/.github/main/profile/assets/slopbucket-horizontal-light.svg" width="540">
 </picture>
 
 <br/><br/>
