@@ -38,9 +38,10 @@ built to surface the rest.
 
 ## Projects
 
+- **[IcebergCTI](https://github.com/IcebergAI/IcebergCTI)** — a cyber threat intelligence authoring and dissemination platform: structure, write, and share intelligence products built for the people who actually consume them. _In development._
+- **[IcebergTTX](https://github.com/IcebergAI/IcebergTTX)** — a cyber and business resilience tabletop exercise platform. _In development._
+- **[IcebergEBS](https://github.com/IcebergAI/IcebergEBS)** — a monitoring tool for Chromium, Electron, and similar extension surfaces, watching for risky or changing extensions before they become an incident. _In development._
 - **[skilldeck](https://github.com/IcebergAI/skilldeck)** — composable, reusable skills for AI coding agents. The foundation the rest is built on.
-- **[IcebergCTI](https://github.com/IcebergAI/IcebergCTI)** — a cyber threat intelligence authoring and dissemination platform: structure, write, and share intelligence products built for the people who actually consume them. _Available._
-- **IcebergExt** *(name TBC)* — a monitoring tool for Chromium, Electron, and similar extension surfaces, watching for risky or changing extensions before they become an incident. _In development._
 
 ## Getting involved
 
