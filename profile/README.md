@@ -41,6 +41,7 @@ built to surface the rest.
 - **[IcebergCTI](https://github.com/IcebergAI/IcebergCTI)** — a cyber threat intelligence authoring and dissemination platform: structure, write, and share intelligence products built for the people who actually consume them. _In development._
 - **[IcebergCM](https://github.com/IcebergAI/IcebergCM)** — a security-first case management tool for cyber teams: alert ingestion, AI-assisted triage, and escalation into investigation cases. _In development._
 - **[IcebergTTX](https://github.com/IcebergAI/IcebergTTX)** — a cyber and business resilience tabletop exercise platform. _In development._
+- **[IcebergSCA](https://github.com/IcebergAI/IcebergSCA)** — supply chain analysis for software projects: lockfile-first dependency scanning against OSV, with a report that never implies a clean result it did not earn. [Docs](https://icebergai.github.io/IcebergSCA/). _In development._
 - **[IcebergEBS](https://github.com/IcebergAI/IcebergEBS)** — a monitoring tool for Chromium, Electron, and similar extension surfaces, watching for risky or changing extensions before they become an incident. _In development._
 - **[skilldeck](https://github.com/IcebergAI/skilldeck)** — composable, reusable skills for AI coding agents. The foundation the rest is built on.
 
